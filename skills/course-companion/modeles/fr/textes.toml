@@ -1,0 +1,22 @@
+# Textes insérés dans les modèles selon les réponses du profil. Modifiables.
+[langue]
+fr = "français"
+en = "anglais"
+
+[niveau]
+debutant = "Je débute dans la plupart des matières : tout expliquer depuis le début, sans supposer de connaissances."
+intermediaire = "J'ai des bases : rappeler brièvement le préalable, puis aller au fond."
+avance = "Je connais les bases : aller droit à ce qui est nouveau ou difficile, sans reprendre les bases."
+
+[facon]
+exemple-puis-methode = "partir d'un exemple concret, puis donner la méthode générale."
+definition-puis-exemple = "donner d'abord la définition précise, puis un exemple qui l'illustre."
+pas-a-pas = "dérouler une procédure pas à pas, chaque étape expliquée, puis un exemple complet."
+
+[resume]
+pdf-typst = "PDF produits avec Typst (repli en Markdown si Typst manque)."
+markdown = "fichiers Markdown (.md)."
+word = "documents Word (.docx)."
+
+[divers]
+inconnu = "?"

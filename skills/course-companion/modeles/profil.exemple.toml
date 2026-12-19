@@ -1,0 +1,24 @@
+# Profil course-companion : écrit par l'onboarding (mode « installer »), modifiable à la main.
+# Copier ce fichier en `profil.toml` à la racine de ton dossier de cours.
+# Profile written by the onboarding (install mode), editable by hand. Copy to `profil.toml` at the root of your courses folder.
+
+langue = "fr"                    # fr | en
+niveau = "debutant"              # debutant | intermediaire | avance
+facon = "exemple-puis-methode"   # exemple-puis-methode | definition-puis-exemple | pas-a-pas
+resume = "pdf-typst"             # pdf-typst | markdown | word
+style = "A"                      # style par défaut : A Manuel | B Carnet de méthode | C Revue | D Fiche technique
+outils = ["claude-code"]         # claude-code | codex | chatgpt | autre (plusieurs possibles)
+# accent = "#B23A26"             # facultatif : ta couleur d'accent (un seul accent, hexadécimal) pour tous les styles
+
+[dossiers]                       # noms des sous-dossiers de chaque cours (laisser vide pour les noms par défaut)
+supports = "Supports"
+resumes = "Résumés"
+fiches = "Fiches"
+entrainement = "Entraînement"
+
+[[cours]]
+nom = "Cours exemple 1"
+style = "B"                      # facultatif : remplace le style par défaut pour ce cours
+
+[[cours]]
+nom = "Cours exemple 2"

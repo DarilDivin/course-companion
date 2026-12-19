@@ -1,0 +1,22 @@
+# Texts inserted in the templates according to the profile answers. Editable.
+[langue]
+fr = "French"
+en = "English"
+
+[niveau]
+debutant = "I am a beginner in most subjects: explain everything from the start, assume no prior knowledge."
+intermediaire = "I have the basics: recall prerequisites briefly, then go deeper."
+avance = "I know the basics: go straight to what is new or hard, without repeating basics."
+
+[facon]
+exemple-puis-methode = "start from a concrete example, then give the general method."
+definition-puis-exemple = "give the precise definition first, then an example that illustrates it."
+pas-a-pas = "walk through a procedure step by step, each step explained, then a complete example."
+
+[resume]
+pdf-typst = "PDF made with Typst (fallback to Markdown if Typst is missing)."
+markdown = "Markdown files (.md)."
+word = "Word documents (.docx)."
+
+[divers]
+inconnu = "?"
