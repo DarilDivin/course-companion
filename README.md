@@ -9,7 +9,7 @@ Un skill pour organiser tes cours et te les faire comprendre depuis le début. I
 Trois modes, choisis selon ce que tu demandes.
 
 1. Installer. Un questionnaire d'une dizaine de questions (langue, niveau, façon d'expliquer, forme des résumés, style de présentation, noms de dossiers, outil, liste des cours). Il écrit `profil.toml` et crée l'arborescence : un dossier par cours avec ses instructions et son `SUIVI.md`, plus un `PLANNING.md` à la racine.
-2. Expliquer et résumer un cours. Tout depuis zéro, en phrases courtes, avec un exemple concret puis la méthode générale. L'essentiel est séparé du facultatif. Les chiffres sont calculés par un programme, jamais inventés. Ce qui n'est pas vérifié est signalé, et aucune consigne n'est inventée. La sortie est un PDF Typst en quatre styles, avec repli en Markdown ou en Word.
+2. Expliquer et résumer un cours. Tout depuis zéro, en phrases courtes, avec un exemple concret puis la méthode générale. L'essentiel est séparé du facultatif. Les chiffres sont calculés par un programme, jamais inventés. Ce qui n'est pas vérifié est signalé, et aucune consigne n'est inventée. La sortie est un PDF Typst en quatre styles, avec repli en Markdown ou en Word. Une variante « cours en images » raconte le chapitre autour d'un seul exemple, avec une image par idée.
 3. Point de la semaine. Il lit les `SUIVI.md` de tous les cours, met `PLANNING.md` à jour, liste les échéances et propose des priorités avec leurs raisons.
 
 ## Installer

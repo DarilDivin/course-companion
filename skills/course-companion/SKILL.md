@@ -13,7 +13,7 @@ Méthode de travail pour un étudiant qui prépare des examens : un dossier par 
 
 1. Chercher `profil.toml` dans le dossier courant, puis dans ses parents.
 2. **Pas de profil, ou l'étudiant veut installer, ajouter un cours ou changer ses réglages** : mode 1, lire `references/onboarding.md`.
-3. **L'étudiant donne un cours, un chapitre, un TD, des annales à expliquer, résumer ou travailler** : mode 2, lire `references/explication.md`, puis `references/sorties.md` pour fabriquer le document.
+3. **L'étudiant donne un cours, un chapitre, un TD, des annales à expliquer, résumer ou travailler** : mode 2, lire `references/explication.md`, puis `references/sorties.md` pour fabriquer le document. Pour un « cours en images » (pas à pas, une image par idée), lire `references/cours-en-images.md`.
 4. **L'étudiant demande le point de la semaine, les priorités, le planning, ou ouvre la conversation à la racine** : mode 3, lire `references/point-semaine.md`.
 
 Quand l'étudiant ne dit pas lequel : proposer les trois en une phrase et lui laisser choisir.

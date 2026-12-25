@@ -2,7 +2,7 @@
 
 ## Choisir la forme
 
-La forme vient de `resume` dans `profil.toml` : `pdf-typst`, `markdown` ou `word`. Si Typst est absent alors que `pdf-typst` est demandé : le dire, proposer l'installation, et en attendant produire le Markdown (même structure).
+La forme vient de `resume` dans `profil.toml` : `pdf-typst`, `markdown` ou `word`. La valeur `images` désigne le cours en images, voir `cours-en-images.md`. Si Typst est absent alors que `pdf-typst` est demandé : le dire, proposer l'installation, et en attendant produire le Markdown (même structure).
 
 ## PDF avec Typst
 

@@ -5,7 +5,7 @@
 langue = "fr"                    # fr | en
 niveau = "debutant"              # debutant | intermediaire | avance
 facon = "exemple-puis-methode"   # exemple-puis-methode | definition-puis-exemple | pas-a-pas
-resume = "pdf-typst"             # pdf-typst | markdown | word
+resume = "pdf-typst"             # pdf-typst | images | markdown | word
 style = "A"                      # style par défaut : A Manuel | B Carnet de méthode | C Revue | D Fiche technique
 outils = ["claude-code"]         # claude-code | codex | chatgpt | autre (plusieurs possibles)
 # accent = "#B23A26"             # facultatif : ta couleur d'accent (un seul accent, hexadécimal) pour tous les styles

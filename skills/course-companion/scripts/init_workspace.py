@@ -41,7 +41,7 @@ CHOIX = {
     "langue": ("fr", "en"),
     "niveau": ("debutant", "intermediaire", "avance"),
     "facon": ("exemple-puis-methode", "definition-puis-exemple", "pas-a-pas"),
-    "resume": ("pdf-typst", "markdown", "word"),
+    "resume": ("pdf-typst", "images", "markdown", "word"),
     "style": ("A", "B", "C", "D"),
 }
 OUTILS = {"claude-code": "CLAUDE.md", "codex": "AGENTS.md", "autre": "AGENTS.md", "chatgpt": None}

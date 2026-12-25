@@ -9,7 +9,7 @@ A skill that organises your courses and explains them from the start. It reprodu
 Three modes, picked from what you ask.
 
 1. Install. About ten questions (language, level, how to explain, summary format, presentation style, folder names, tool, list of courses). It writes `profil.toml` and builds the tree: one folder per course with its instructions and `SUIVI.md`, plus a `PLANNING.md` at the root.
-2. Explain and summarize a course. Everything from scratch, short sentences, a concrete example then the general method. Essential is separated from optional. Numbers come from a program, never invented. What is not verified is flagged, and no instruction is ever invented. Output is a Typst PDF in four styles, with a Markdown or Word fallback.
+2. Explain and summarize a course. Everything from scratch, short sentences, a concrete example then the general method. Essential is separated from optional. Numbers come from a program, never invented. What is not verified is flagged, and no instruction is ever invented. Output is a Typst PDF in four styles, with a Markdown or Word fallback. An "illustrated course" variant tells the chapter around a single example, with one picture per idea (the method file is in French).
 3. Weekly review. It reads the `SUIVI.md` of every course, updates `PLANNING.md`, lists deadlines and proposes priorities with reasons.
 
 ## Install

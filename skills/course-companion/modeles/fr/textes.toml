@@ -14,6 +14,7 @@ definition-puis-exemple = "donner d'abord la définition précise, puis un exemp
 pas-a-pas = "dérouler une procédure pas à pas, chaque étape expliquée, puis un exemple complet."
 
 [resume]
+images = "cours en images en PDF (Typst) : un seul exemple, une image par idée."
 pdf-typst = "PDF produits avec Typst (repli en Markdown si Typst manque)."
 markdown = "fichiers Markdown (.md)."
 word = "documents Word (.docx)."

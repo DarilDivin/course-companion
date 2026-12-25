@@ -14,6 +14,7 @@ definition-puis-exemple = "give the precise definition first, then an example th
 pas-a-pas = "walk through a procedure step by step, each step explained, then a complete example."
 
 [resume]
+images = "illustrated course in PDF (Typst): one example, one picture per idea."
 pdf-typst = "PDF made with Typst (fallback to Markdown if Typst is missing)."
 markdown = "Markdown files (.md)."
 word = "Word documents (.docx)."
